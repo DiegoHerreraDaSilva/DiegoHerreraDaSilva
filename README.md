@@ -15,9 +15,6 @@
 <a href="https://www.linkedin.com/in/diegoherreradasilva" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="https://diegoherrerasilvadev.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
-</a>
 <a href="mailto:diegoherrerasilva12@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
