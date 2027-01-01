@@ -15,7 +15,10 @@
 <a href="https://www.linkedin.com/in/diegoherreradasilva" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="mailto:diegoherrerasilva12@email.com">
+<a href="https://diegoherrerasilvadev.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
+</a>
+<a href="mailto:diegoherrerasilva12@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
@@ -28,10 +31,13 @@
 ## 👾 Sobre mim
 
 🎓 Estudante de **Ciência da Computação**  
+🖥️ Estagiário de **Suporte de TI** na Schwaben Engineering  
 ☕ Focado em **Desenvolvimento FullStack**  
+🤖 Automações e integrações com IA (servidores MCP, APIs e dashboards de TI)  
 📚 Aprendendo e evoluindo constantemente em desenvolvimento de software  
 ⚙️ Interesse em APIs, bancos de dados, arquitetura backend e IA  
-🎯 Objetivo: construir soluções escaláveis e me tornar um desenvolvedor backend de alto nível
+🎯 Objetivo: vaga de estágio ou júnior em TI, no Brasil ou no exterior  
+🌎 Inglês avançado
 
 ---
 
@@ -45,7 +51,16 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🔧 Backend
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### 🖥️ Suporte & Infraestrutura
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+![GLPI](https://img.shields.io/badge/GLPI-F8B133?style=for-the-badge&logo=glpi&logoColor=white)
 
 ### 🗄️ Banco de Dados
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
